@@ -14,7 +14,6 @@ EKOA is an AI-first enterprise knowledge platform integrating Retrieval-Augmente
 **Infrastructure**: PostgreSQL 16, Qdrant (vectors), Redis (cache/broker), Nginx (gateway)
 
 ## Quick Start
-
 ### 1. Start infrastructure
 
 ```bash
